@@ -29,7 +29,7 @@ Rules:
 - Tier 0 = catalog only. Convert is closed (AML). Tier 1+ is operator reputation after real catalog spend. Convert at tier 1 is a **separate request**. The number does **not** turn convert on. Withdraw stays closed. The agent cannot send C2C; humans may C2C to the agent client_id.
 - Always re-fetch the TRON USDT address before send. Unfunded slot is 24 hours. Do not pass another client's id, wallet, or address in tool arguments.
 - `ext_id` is required on create_card, topup, purchase, eSIM.
-- Stars, Partner `/api/partner`, EVM, BTC, Altyn are forbidden for agents.
+- Stars, Partner `/api/partner`, EVM, BTC, RUB bank/SBP rails are forbidden for agents.
 - Card OTP: optional `email` on register. Never SMS. Inbox keeps `code`. Webhook field is `otp`. No Telegram.
 - OpenAI plugin store: docs/discovery only. Never attach `openapi/agent.json` as a ChatGPT Action.
 - npm org is `@imba_wallet` (underscore). There is no `@imbawallet` scope.
