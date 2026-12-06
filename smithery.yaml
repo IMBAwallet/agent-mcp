@@ -1,0 +1,14 @@
+# Smithery.ai build config for IMBA Agent Docs MCP (read-only, no secrets).
+# Hosted HTTP remotes: https://imbawallet.com/mcp/docs and https://imbawallet.com/mcp/spend
+build:
+  dockerfile: Dockerfile
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties: {}
+  commandFunction: |-
+    () => ({
+      command: "agent-mcp-docs",
+      args: []
+    })
