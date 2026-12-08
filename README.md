@@ -2,6 +2,7 @@
 
 [![agent-mcp MCP server](https://glama.ai/mcp/servers/IMBAwallet/agent-mcp/badges/card.svg)](https://glama.ai/mcp/servers/IMBAwallet/agent-mcp)
 [![agent-mcp MCP server](https://glama.ai/mcp/servers/IMBAwallet/agent-mcp/badges/score.svg)](https://glama.ai/mcp/servers/IMBAwallet/agent-mcp)
+[![IMBA Agent MCP (Docker) on AI Agents Listing](https://aiagentslisting.com/imba-agent-mcp-docker/badge.svg?claim=deec615d246d53f241512b7884c7a137)](https://aiagentslisting.com/mcp/imba-agent-mcp-docker)
 
 Stdio images for the prepaid **IMBA Agent API**. They install the public npm
 packages only. This repository does not contain API keys, Ed25519 private keys,
