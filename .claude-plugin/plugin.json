@@ -1,6 +1,6 @@
 {
   "name": "imba-agent",
-  "description": "IMBA prepaid Agent API docs MCP (Visa, eSIM, gift-card playbooks), plus optional spend MCP with the operator key. No withdraw. Not a ChatGPT money plugin.",
+  "description": "Ed25519 MCP server for AI agents (zero crypto withdrawal): virtual Visa/Mastercard prepaid, KYT screening (TRON USDT), travel eSIM & 20k gift cards.",
   "version": "0.1.5",
   "author": {
     "name": "IMBA Wallet",
@@ -9,7 +9,7 @@
   "homepage": "https://imbawallet.com/agent_api_about_en.html",
   "repository": "https://github.com/IMBAwallet/agent-mcp",
   "license": "MIT",
-  "keywords": ["mcp", "imba", "agent-api", "esim", "gift-cards", "prepaid-visa"],
+  "keywords": ["mcp", "imba", "ed25519", "agent-api", "kyt", "tron-usdt", "travel-esim", "esim", "gift-cards", "prepaid-visa", "usdt"],
   "skills": "./skills/",
   "mcpServers": "./mcp.json"
 }

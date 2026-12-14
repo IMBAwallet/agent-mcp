@@ -1,6 +1,6 @@
-# Install IMBA Agent MCP
+# Install IMBA Agent MCP — Ed25519 MCP Server (Virtual Visa/Mastercard, KYT TRON USDT & Travel eSIM)
 
-Cline and other agents: use this file plus README.md. Public repo only. No API keys in git.
+Cline and other agents: use this file plus README.md. Ed25519 MCP server for autonomous AI agents with zero crypto withdrawal — virtual Visa/Mastercard prepaid cards, KYT address screening (`tron_usdt`, `eth`, `btc`), travel eSIM (150+ countries), and ~20,000 gift cards. Public repo only. No API keys in git.
 
 ## Docs (default, no secrets)
 

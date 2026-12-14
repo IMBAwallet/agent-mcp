@@ -3,7 +3,7 @@
   "authorUrl": "https://github.com/IMBAwallet",
   "category": "finance",
   "cloudEndpoint": "https://imbawallet.com/mcp/docs",
-  "description": "Prepaid IMBA Agent API docs MCP: Visa prepaid, travel eSIM, gift cards, and KYT playbooks. Spend MCP uses the operator Ed25519 key.",
+  "description": "Ed25519 MCP server for AI agents (zero crypto withdrawal): virtual Visa/Mastercard prepaid, KYT screening (TRON USDT), travel eSIM & 20k gift cards.",
   "homepage": "https://imbawallet.com/agent_api_about_en.html",
   "icon": "https://raw.githubusercontent.com/IMBAwallet/agent-mcp/main/assets/logo.png",
   "identifier": "imbawallet-agent-docs",
@@ -13,8 +13,12 @@
   "tags": [
     "mcp",
     "imba",
+    "ed25519",
     "agent-api",
     "prepaid-visa",
+    "kyt",
+    "tron-usdt",
+    "travel-esim",
     "esim",
     "gift-cards",
     "usdt"
