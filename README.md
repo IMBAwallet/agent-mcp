@@ -1,5 +1,7 @@
 # IMBA Wallet Agent MCP — Ed25519 MCP Server for Virtual Visa/Mastercard Prepaid, KYT Address Screening (TRON USDT) & Travel eSIM
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-imbawallet-agent-mcp-dde139ce/badge.svg)](https://www.tensorblock.co/mcp/servers/github-imbawallet-agent-mcp-dde139ce)
+
 [![agent-mcp MCP server](https://glama.ai/mcp/servers/IMBAwallet/agent-mcp/badges/card.svg)](https://glama.ai/mcp/servers/IMBAwallet/agent-mcp)
 [![agent-mcp MCP server](https://glama.ai/mcp/servers/IMBAwallet/agent-mcp/badges/score.svg)](https://glama.ai/mcp/servers/IMBAwallet/agent-mcp)
 [![IMBA Agent MCP (Docker) on AI Agents Listing](https://aiagentslisting.com/imba-agent-mcp-docker/badge.svg?claim=deec615d246d53f241512b7884c7a137)](https://aiagentslisting.com/mcp/imba-agent-mcp-docker)
